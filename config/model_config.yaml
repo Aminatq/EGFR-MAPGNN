@@ -1,0 +1,54 @@
+project:
+  name: EGFR-MAPGNN
+  conda_environment: egfr-mapgnn
+  default_seed: 42
+  device: cuda
+
+paths:
+  raw_csv: data/raw/3_EGFR_categorized_complete.csv
+  processed_dir: data/processed
+  split_dir: data/splits
+  general_sdf_dir: data/sdf/general
+  c797s_sdf_dir: data/sdf/c797s
+
+features:
+  node_dim: 27
+  edge_dim: 12
+  pharmacophore_dim: 39
+  mutation_dim: 6
+
+model:
+  hidden_dim: 128
+  pharmacophore_hidden_dim: 256
+  mutation_hidden_dim: 32
+  attention_heads: [8, 8, 4, 4, 2]
+  fusion_dim: 288
+  dropout: 0.30
+
+splits:
+  general: [0.85, 0.15, 0.00]
+  c797s: [0.70, 0.15, 0.15]
+  strategies: [group_random, scaffold]
+  seeds: [42, 123, 2024]
+
+stage1:
+  epochs: 200
+  batch_size: 64
+  learning_rate: 0.0005
+  weight_decay: 0.0005
+  loss: huber
+  patience: 40
+  minimum_improvement: 0.0001
+  gradient_clip: 2.0
+
+stage2:
+  epochs: 200
+  batch_size: 32
+  learning_rate: 0.0001
+  weight_decay: 0.0005
+  loss: huber
+  patience: 40
+  minimum_improvement: 0.0001
+  gradient_clip: 2.0
+  frozen_gatv2_layers: 2
+

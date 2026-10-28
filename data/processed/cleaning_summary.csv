@@ -1,0 +1,3 @@
+dataset,activity_records_before_aggregation,ligand_context_pairs,unique_molecules,shared_smiles_between_stages
+general_egfr,16110,11809,9905,0
+c797s,1185,710,561,0

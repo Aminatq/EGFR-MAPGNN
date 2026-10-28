@@ -1,0 +1,27 @@
+study_name: EGFR-MAPGNN branch ablation
+primary_split: scaffold_seed42
+training_seeds: [42, 123, 2024]
+variants:
+  full: [graph, pharmacophore, mutation]
+  no_graph: [pharmacophore, mutation]
+  no_pharmacophore: [graph, mutation]
+  no_mutation: [graph, pharmacophore]
+stage1:
+  epochs: 200
+  patience: 40
+  batch: 64
+  learning_rate: 0.0005
+stage2:
+  epochs: 200
+  patience: 40
+  batch: 32
+  learning_rate: 0.0001
+  freeze_gnn_layers: 2
+common:
+  seed: 42
+  weight_decay: 0.0005
+  dropout: 0.30
+  loss: huber
+  minimum_delta: 0.0001
+  gradient_clip: 2.0
+  device: cuda

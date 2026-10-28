@@ -1,0 +1,27 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated model artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+logs/
+
+# Generated conformers and feature caches
+data/sdf/
+*.sdf
+*.sdf.gz
+*.pkl
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private or machine-specific settings
+.env
+*.local.yaml

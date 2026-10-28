@@ -1,0 +1,6 @@
+context_label,aggregated_context_records,total_measurements,repeated_context_records,median_pIC50_sd,max_pIC50_sd
+L858R/T790M/C797S,517,956,165,0.0,2.055075829906689
+T790M/C797S/Exon19Del,77,107,17,0.0,0.7998169433421263
+T790M/C797S,66,71,4,0.0,2.114249275747777
+L858R/C797S,42,42,0,0.0,0.0
+C797S,8,9,1,0.0,0.4949747468305827

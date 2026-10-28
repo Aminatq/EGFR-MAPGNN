@@ -1,0 +1,5 @@
+category,ic50_records,unique_compounds,unique_assay_descriptions,triple_rows_with_all_three_explicit_tokens
+all_C797S_containing,1185,561,92,
+C797S_only,9,8,3,
+T790M_C797S,178,136,28,
+L858R_T790M_C797S,956,517,59,956.0

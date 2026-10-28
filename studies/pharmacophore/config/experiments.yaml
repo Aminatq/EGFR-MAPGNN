@@ -1,0 +1,46 @@
+fixed_design:
+  conformers: existing_sdf_files
+  split: scaffold_seed42
+  active_training_seeds: [42]
+  deferred_training_seeds: [123, 2024]
+  graph_embedding_dim: 128
+  mutation_embedding_dim: 32
+
+controls:
+  existing_full:
+    standardization: false
+    pharmacophore_embedding_dim: 128
+    learned_gate: false
+    source: ../ablation_study/outputs/full
+  no_pharmacophore:
+    standardization: null
+    pharmacophore_embedding_dim: 0
+    learned_gate: null
+    source: ../ablation_study/outputs/no_pharmacophore
+
+experiments:
+  improved_a:
+    standardization: true
+    pharmacophore_embedding_dim: 128
+    learned_gate: false
+  improved_b:
+    standardization: true
+    pharmacophore_embedding_dim: 32
+    learned_gate: false
+  improved_c:
+    standardization: true
+    pharmacophore_embedding_dim: 32
+    learned_gate: true
+
+training:
+  stage1_epochs: 200
+  stage2_epochs: 200
+  patience: 40
+  stage1_batch: 64
+  stage2_batch: 32
+  stage1_lr: 0.0005
+  stage2_lr: 0.0001
+  weight_decay: 0.0005
+  dropout: 0.30
+  loss: huber
+  gradient_clip: 2.0

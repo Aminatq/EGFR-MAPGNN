@@ -1,0 +1,13 @@
+dataset,method,split,n_context_rows,n_unique_compounds,n_scaffolds
+general_egfr,group_random,train,9883,8276,3096
+general_egfr,group_random,val,1757,1461,881
+general_egfr,group_random,test,0,0,0
+general_egfr,scaffold,train,9887,8276,2918
+general_egfr,scaffold,val,1753,1461,515
+general_egfr,scaffold,test,0,0,0
+c797s,group_random,train,489,393,228
+c797s,group_random,val,110,84,66
+c797s,group_random,test,111,84,67
+c797s,scaffold,train,516,393,204
+c797s,scaffold,val,97,84,42
+c797s,scaffold,test,97,84,43

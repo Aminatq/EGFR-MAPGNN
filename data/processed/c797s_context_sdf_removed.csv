@@ -1,0 +1,1 @@
+compound_id,molecule_chembl_id,smiles,sdf_file,pIC50,pIC50_sd,n_measurements,n_assays,context_label,mut_baseline,mut_l858r,mut_t790m,mut_c797s,mut_exon19del,mut_other
